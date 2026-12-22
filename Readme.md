@@ -1,7 +1,5 @@
 # 🔬 Fairness-Aware Multi-Ethnic Skin Disease Classifier
 
-**Author:** Yash Bais
-
 > A fairness-aware medical AI system that classifies skin diseases across diverse skin tones, with explainability (Grad-CAM), fairness auditing (equalized odds), and a full deployment stack.
 
 ---
