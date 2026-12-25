@@ -1,7 +1,7 @@
 """
 app.py — Phase 5: Streamlit Frontend Dashboard
 Multi-Ethnic Skin Disease Classifier (Fairness-Aware Medical AI)
-Author: Yash Bais
+
 
 Usage
 ─────
