@@ -70,7 +70,7 @@ Clinical Image [3×224×224]          Patient Metadata [age_norm]
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 | Layer         | Technology                        |
 |---------------|-----------------------------------|
