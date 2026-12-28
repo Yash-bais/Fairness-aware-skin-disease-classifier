@@ -159,7 +159,7 @@ This tool is for **research purposes only** and must not be used as a substitute
 
 ---
 
-##  Advanced Improvements (Future Work)
+##  (Future Work)
 
 1. **Ensemble Architecture** — Combine CNN (local texture) + ViT (global context)
 2. **OOD Detection** — Flag low-confidence predictions as "Refer to Specialist"
