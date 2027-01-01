@@ -12,7 +12,7 @@ This project tackles the **"Melanoma Gap"** in dermatological AI — the well-do
 
 ---
 
-##  System Architecture
+##  System architecture
 
 ```
 Clinical Image [3×224×224]          Patient Metadata [age_norm]
